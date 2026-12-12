@@ -25,6 +25,7 @@
 | Physics | Confidence intervals for mean of log-normal | Olsson (2005) | <https://doi.org/10.1080/10691898.2005.11910638> |
 | Physics | ECEF to LLA coordinates | Bowring (1976) | <https://doi.org/10.1179/sre.1976.23.181.323> |
 | Physics | Significant digit dogma | John Denker on Uncertainty | [Original](https://www.av8n.com/physics/uncertainty.htm), [Wayback Machine](https://web.archive.org/web/20250723141142/https://www.av8n.com/physics/uncertainty.htm), [archive.today](https://archive.md/Y3Pg) |
+| VLC | Audio changes pitch randomly | Tools > Preferences > [Show settings: All] > Audio resampler > [Disable] | [Original](https://www.reddit.com/r/VLC/comments/b0i9ff/music_seems_to_pitch_shift_all_over_the_place), [Wayback Machine](https://web.archive.org/web/20250114033845/https://old.reddit.com/r/VLC/comments/b0i9ff/music_seems_to_pitch_shift_all_over_the_place/) |
 | WSL | Windows broken with [WARN: COPY MODE] | `wsl --shutdown` then restart | <https://github.com/microsoft/wslg/discussions/312#discussioncomment-7607596> |
 | Xournal++ | PDF background path not relative | File > Annotate PDF > Check "Attach file to the journal | <https://github.com/xournalpp/xournalpp/pull/2106> |
 
